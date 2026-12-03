@@ -99,7 +99,7 @@ const handleClear =()=>{
               <div key={student.id} className="student-item">
                 <h3>{student.name}</h3>
                 <p>Age:{student.age}</p>
-                <p>Grade: {student.grade}</p>
+                <p>Class {student.grade}</p>
                 <button onClick={() => handleRemove(student.id)}>Remove</button>
               </div>
             ))
